@@ -1,0 +1,64 @@
+{
+ "cards": [
+  {
+   "card": "Tray Count"
+  },
+  {
+   "card": "Milk Packet Counter"
+  },
+  {
+   "card": "Half-Litre-Milk Packet Counter"
+  },
+  {
+   "card": "One-Litre-Milk Packet Counter"
+  },
+  {
+   "card": "Others"
+  },
+  {
+   "card": "Sensor Count"
+  },
+  {
+   "card": "Curd Packet Counter"
+  },
+  {
+   "card": "Haed A Curd Counter"
+  },
+  {
+   "card": "Haed B Curd Counter"
+  }
+ ],
+ "charts": [
+  {
+   "width": "Half"
+  },
+  {
+   "chart": "Tray-Counter",
+   "width": "Half"
+  },
+  {
+   "chart": "Milk Packet Counter",
+   "width": "Half"
+  },
+  {
+   "chart": "Sensor Count",
+   "width": "Half"
+  },
+  {
+   "chart": "Curd Packet Counter",
+   "width": "Half"
+  }
+ ],
+ "creation": "2025-09-15 20:59:53.303476",
+ "dashboard_name": "Bamul-Dash",
+ "docstatus": 0,
+ "doctype": "Dashboard",
+ "idx": 0,
+ "is_default": 0,
+ "is_standard": 1,
+ "modified": "2025-10-23 15:07:28.269382",
+ "modified_by": "Administrator",
+ "module": "Milk Packet Counter",
+ "name": "Bamul-Dash",
+ "owner": "Administrator"
+}

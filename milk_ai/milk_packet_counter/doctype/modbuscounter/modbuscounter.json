@@ -1,0 +1,89 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-10-09 21:31:11.039202",
+ "default_view": "List",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "assembly_line",
+  "machine_id",
+  "from_time",
+  "to_time",
+  "counted_packets",
+  "derived_count",
+  "packet_type",
+  "head"
+ ],
+ "fields": [
+  {
+   "fieldname": "assembly_line",
+   "fieldtype": "Int",
+   "label": "Assembly Line"
+  },
+  {
+   "fieldname": "machine_id",
+   "fieldtype": "Int",
+   "label": "Machine ID"
+  },
+  {
+   "fieldname": "from_time",
+   "fieldtype": "Datetime",
+   "label": "From Time"
+  },
+  {
+   "fieldname": "to_time",
+   "fieldtype": "Datetime",
+   "label": "To Time"
+  },
+  {
+   "fieldname": "counted_packets",
+   "fieldtype": "Float",
+   "label": "Counted Packets"
+  },
+  {
+   "fieldname": "derived_count",
+   "fieldtype": "Float",
+   "label": "Derived Count"
+  },
+  {
+   "fieldname": "packet_type",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Packet Type",
+   "reqd": 1
+  },
+  {
+   "fieldname": "head",
+   "fieldtype": "Select",
+   "label": "Head",
+   "options": "A\nB"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-10-23 14:47:36.707669",
+ "modified_by": "Administrator",
+ "module": "Milk Packet Counter",
+ "name": "ModbusCounter",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

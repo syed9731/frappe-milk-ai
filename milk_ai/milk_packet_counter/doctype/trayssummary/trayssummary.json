@@ -1,0 +1,80 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-10-24 17:10:25.593359",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "total_packet_count",
+  "total_litre_count",
+  "packet_type",
+  "quantity_type",
+  "conveyor_belt_number",
+  "run_start_time",
+  "run_end_time"
+ ],
+ "fields": [
+  {
+   "fieldname": "total_packet_count",
+   "fieldtype": "Float",
+   "label": "Total Packet Count"
+  },
+  {
+   "fieldname": "total_litre_count",
+   "fieldtype": "Float",
+   "label": "Total Litre Count"
+  },
+  {
+   "fieldname": "packet_type",
+   "fieldtype": "Data",
+   "label": "Packet Type"
+  },
+  {
+   "fieldname": "quantity_type",
+   "fieldtype": "Data",
+   "label": "Quantity Type"
+  },
+  {
+   "fieldname": "conveyor_belt_number",
+   "fieldtype": "Int",
+   "label": "Conveyor Belt Number"
+  },
+  {
+   "fieldname": "run_start_time",
+   "fieldtype": "Datetime",
+   "label": "Run Start Time",
+     "search_index": 1
+},
+  {
+   "fieldname": "run_end_time",
+   "fieldtype": "Datetime",
+   "label": "Run End Time"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-10-24 18:03:36.234764",
+ "modified_by": "Administrator",
+ "module": "Milk Packet Counter",
+ "name": "TraysSummary",
+ "owner": "praveena@cumulations.com",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,80 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "autoincrement",
+ "creation": "2025-10-23 14:23:13.472418",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "alert_id",
+  "alert_type",
+  "description",
+  "resolved",
+  "resolved_time",
+  "resolved_by_user"
+ ],
+ "fields": [
+  {
+   "fieldname": "alert_id",
+   "fieldtype": "Data",
+   "label": "Alert Id",
+   "read_only": 1
+  },
+  {
+   "fieldname": "alert_type",
+   "fieldtype": "Select",
+   "label": "Alert Type",
+   "options": "InActivity\nGeneral\nOthers"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Small Text",
+   "label": "Description"
+  },
+  {
+   "default": "0",
+   "fieldname": "resolved",
+   "fieldtype": "Check",
+   "label": "Resolved"
+  },
+  {
+   "fieldname": "resolved_time",
+   "fieldtype": "Datetime",
+   "label": "Resolved Time"
+  },
+  {
+   "fieldname": "resolved_by_user",
+   "fieldtype": "Link",
+   "label": "Resolved By User",
+   "options": "User"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-10-23 14:45:11.668278",
+ "modified_by": "Administrator",
+ "module": "Milk Packet Counter",
+ "name": "Alerts",
+ "naming_rule": "Autoincrement",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "alert_id"
+}
